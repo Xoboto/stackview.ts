@@ -1,0 +1,98 @@
+{
+  "name": "stackview.ts",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript library for managing DOM history with smooth transitions and view chaining. Pure JavaScript implementation without external dependencies.",
+  "main": "dist/stackview.js",
+  "module": "dist/stackview.js",
+  "types": "dist/stackview.d.ts",
+  "files": [
+    "src/",
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "build:examples": "tsc -p examples/tsconfig.json",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "type-check": "tsc --noEmit",
+    "test": "echo \"No tests specified\" && exit 0",
+    "test:coverage": "echo \"No tests specified\" && exit 0",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean",
+    "prepublishOnly": "npm run build",
+    "dev": "npm run build:watch",
+    "example": "npm run build && npm run build:examples && npx http-server . -p 8080 -c-1 -o /examples/"
+  },
+  "keywords": [
+    "stackview",
+    "typescript",
+    "navigation",
+    "dom",
+    "history",
+    "transitions",
+    "view-management",
+    "web-components",
+    "custom-elements",
+    "frontend",
+    "ui",
+    "javascript",
+    "web",
+    "lifecycle",
+    "animation",
+    "lightweight",
+    "zero-dependencies"
+  ],
+  "author": {
+    "name": "Xoboto",
+    "email": "info@xoboto.com",
+    "url": "https://github.com/xoboto/stackview.ts"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xoboto/stackview.ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xoboto/stackview.ts/issues"
+  },
+  "homepage": "https://github.com/xoboto/stackview.ts#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ],
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.57.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.2.2"
+  },
+  "eslintConfig": {
+    "extends": [
+      "eslint:recommended",
+      "plugin:@typescript-eslint/recommended"
+    ],
+    "parser": "@typescript-eslint/parser",
+    "plugins": [
+      "@typescript-eslint"
+    ],
+    "parserOptions": {
+      "ecmaVersion": 2020,
+      "sourceType": "module"
+    },
+    "rules": {
+      "@typescript-eslint/no-unused-vars": "error",
+      "@typescript-eslint/no-explicit-any": "warn",
+      "@typescript-eslint/explicit-function-return-type": "warn",
+      "prefer-spread": "off"
+    }
+  }
+}

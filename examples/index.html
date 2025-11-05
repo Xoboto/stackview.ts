@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StackView Examples</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>🚀 StackView Examples</h1>
+
+  <!-- Example 1: Basic Navigation -->
+  <div class="example">
+    <h2>Example 1: Basic Navigation</h2>
+    <p>Simple stack navigation with default fade transition</p>
+    <div class="example-content">
+      <div class="example-controls">
+        <button id="startExample1">Start Example</button>
+      </div>
+      <div class="example-view">
+        <stack-view id="example1"></stack-view>
+      </div>
+    </div>
+  </div>
+
+  <!-- Example 2: Transition Effects -->
+  <div class="example">
+    <h2>Example 2: Transition Effects</h2>
+    <p>Different transition effects: fade, slide, scale, flip</p>
+    <div class="example-content">
+      <div class="example-controls">
+        <button id="fadeExample">Fade Transition</button>
+        <button id="slideExample">Slide Transition</button>
+        <button id="scaleExample">Scale Transition</button>
+        <button id="flipExample">Flip Transition</button>
+      </div>
+      <div class="example-view">
+        <stack-view id="example2"></stack-view>
+      </div>
+    </div>
+  </div>
+
+  <!-- Example 3: Lifecycle Methods -->
+  <div class="example">
+    <h2>Example 3: Lifecycle Methods</h2>
+    <p>Demonstrates stackViewShowing, stackViewHidden, stackViewHiding</p>
+    <div class="example-content">
+      <div class="example-controls">
+        <button id="startExample3">Start Lifecycle Demo</button>
+        <div id="lifecycleLogs" class="logs" style="margin-top: 15px;"></div>
+      </div>
+      <div class="example-view">
+        <stack-view id="example3"></stack-view>
+      </div>
+    </div>
+  </div>
+
+  <!-- Example 4: Multi-Step Navigation -->
+  <div class="example">
+    <h2>Example 4: Multi-Step Navigation Flow</h2>
+    <p>Navigate through multiple views with history management</p>
+    <div class="example-content">
+      <div class="example-controls">
+        <button id="startExample4">Start Navigation Flow</button>
+      </div>
+      <div class="example-view">
+        <stack-view id="example4"></stack-view>
+      </div>
+    </div>
+  </div>
+
+  <!-- Example 5: Custom Views with Actions -->
+  <div class="example">
+    <h2>Example 5: Custom Views with Actions</h2>
+    <p>Interactive views with form inputs and actions</p>
+    <div class="example-content">
+      <div class="example-controls">
+        <button id="startExample5">Start Form Demo</button>
+      </div>
+      <div class="example-view">
+        <stack-view id="example5"></stack-view>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./dist/examples/basic.js"></script>
+  <script type="module" src="./dist/examples/transitions.js"></script>
+  <script type="module" src="./dist/examples/lifecycle.js"></script>
+  <script type="module" src="./dist/examples/navigation.js"></script>
+  <script type="module" src="./dist/examples/custom.js"></script>
+</body>
+</html>
