@@ -1,6 +1,6 @@
 {
   "name": "stackview.ts",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight TypeScript library for managing DOM history with smooth transitions and view chaining. Pure JavaScript implementation without external dependencies.",
   "main": "dist/stackview.js",
   "module": "dist/stackview.js",
