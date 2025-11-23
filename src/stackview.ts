@@ -231,7 +231,6 @@ export class StackView extends HTMLElement {
 			await this.complete();
 		});
 
-		this.appendChild(this.backButtonElement);
 		this.updateBackButton();
 	}
 
@@ -241,10 +240,20 @@ export class StackView extends HTMLElement {
 	private updateBackButton(): void {
 		if (!this.backButtonElement) return;
 
+		if (this.showBackButton) {
+			if (!this.contains(this.backButtonElement)) {
+				this.insertBefore(this.backButtonElement, this.firstChild);
+			}
+		} else {
+			if (this.backButtonElement.parentElement) {
+				this.backButtonElement.parentElement.removeChild(this.backButtonElement);
+			}
+		}
+
 		const hasHistory = this.canGoBack();
 		const hasCurrentView = this.currentView !== null;
 
-		if (!this.showBackButton || !hasCurrentView) {
+		if (!hasCurrentView) {
 			this.backButtonElement.style.opacity = '0';
 			this.backButtonElement.style.visibility = 'hidden';
 			return;
